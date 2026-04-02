@@ -1,0 +1,45 @@
+/* 1. Ép nút Start Now sang màu Cam */
+.lp-button.button-start-now, 
+.lp-button.button-enroll-course, 
+.lp-button.button-finish-course {
+    background-color: #ff6600 !important;
+    border: none !important;
+    color: #fff !important;
+    padding: 15px 30px !important;
+    border-radius: 5px !important;
+    font-weight: bold !important;
+    text-transform: uppercase !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1) !important;
+    transition: 0.3s;
+}
+
+.lp-button.button-start-now:hover {
+    background-color: #e65c00 !important;
+    transform: translateY(-2px);
+}
+
+/* 2. Ẩn các Nav Item #1, #2, #3 (Thường nằm trong thẻ ul) */
+/* Lưu ý: Đây là cách ẩn nhanh, đúng nhất bạn nên vào Giao diện -> Menu để xóa */
+header ul, .menu, #primary-menu {
+    display: none !important;
+}
+
+/* 3. Style cho thanh thông báo (Yêu cầu 1) */
+#lp-custom-notify {
+    position: fixed; /* Ép nó dính lên đầu trang */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999999;
+    background: #ff6600;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+/* Đẩy nội dung trang xuống để không bị thanh thông báo che mất */
+body {
+    margin-top: 40px !important;
+}
